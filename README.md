@@ -1,0 +1,1 @@
+This project demonstrates event-driven GUI programming in Java using AWT, including custom button event handling and basic calculator logic.
